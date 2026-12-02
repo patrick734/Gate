@@ -14,7 +14,7 @@ export const SITE = {
     gate: "0x3FeF9BA3fdBE56DbF2667C17BE384aD8058A8112" as `0x${string}` | "",
     feeVault: "0xB172ff200aFc23ABbfe3472987FB7b2Ea32c3764" as `0x${string}` | "",
     /** The $GATE token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x4139901d7c8de2567e69e9516689c23ff726b71f" as `0x${string}` | "",
   },
   /** Block Gate was deployed at. */
   deployBlock: 15602368,
